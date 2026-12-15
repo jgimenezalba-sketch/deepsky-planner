@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d18">
+  <meta name="description" content="DeepSky Planner - Your deep sky astrophotography companion">
+  <title>DeepSky Planner</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #080d18;
+      color: #e8efff;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    header {
+      padding: 22px;
+      border-bottom: 1px solid #1c2b43;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo { font-size: 30px; }
+    h1 { font-size: 21px; margin: 0; letter-spacing: .5px; }
+    header p { color: #8496b5; margin: 4px 0 0; font-size: 12px; }
+    main { max-width: 950px; margin: auto; padding: 28px 20px; }
+    .welcome {
+      padding: 30px 24px;
+      border: 1px solid #24416b;
+      border-radius: 18px;
+      background: linear-gradient(135deg,#102440,#111a2d 70%);
+    }
+    .welcome small { color: #60a5fa; letter-spacing: 2px; }
+    h2 { font-size: 27px; margin: 12px 0; }
+    .welcome p { color: #a9bad4; line-height: 1.6; }
+    .section-title { margin: 32px 0 15px; font-size: 18px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(145px,1fr));
+      gap: 12px;
+    }
+    .item {
+      background: #111b2c;
+      border: 1px solid #24344e;
+      padding: 20px 15px;
+      border-radius: 13px;
+    }
+    .item span { font-size: 25px; }
+    .item h3 { font-size: 15px; margin-bottom: 6px; }
+    .item p { color: #899bb8; font-size: 12px; margin: 0; }
+    footer { text-align: center; padding: 30px; color: #63748f; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">🌌</div>
+    <div>
+      <h1>DeepSky Planner</h1>
+      <p>DEEP SKY ASTROPHOTOGRAPHY PLATFORM</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="welcome">
+      <small>WELCOME TO YOUR OBSERVATORY</small>
+      <h2>Explore the universe.</h2>
+      <p>Your personal platform for discovering deep-sky objects, planning imaging sessions and managing your astrophotography equipment.</p>
+    </section>
+
+    <h2 class="section-title">Your observatory</h2>
+    <section class="grid">
+      <div class="item"><span>🔭</span><h3>Object Catalog</h3><p>Discover deep-sky targets.</p></div>
+      <div class="item"><span>🗺️</span><h3>Sky Map</h3><p>Explore the night sky.</p></div>
+      <div class="item"><span>📅</span><h3>Imaging Planner</h3><p>Plan your sessions.</p></div>
+      <div class="item"><span>⚙️</span><h3>My Equipment</h3><p>Manage your setup.</p></div>
+    </section>
+  </main>
+
+  <footer>DEEP SKY PLANNER · VERSION 0.1 · DARK OBSERVATORY</footer>
+</body>
+</html>
